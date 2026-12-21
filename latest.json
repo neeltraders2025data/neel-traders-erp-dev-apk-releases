@@ -1,32 +1,45 @@
 {
   "packageId": "in.neeltraders.erp.dev",
-  "versionName": "1.0.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/neeltraders2025data/neel-traders-erp-dev-apk-releases/releases/download/v1.0.4/app-debug.apk",
-  "fileSizeBytes": 13993186,
-  "sha256": "3B1366C4FF0FA379535DA45B1BDB29DC776B787D2B350562F1AB236BC98AA9A2",
-  "signingCertificateSha256": "32:20:28:15:D6:55:C2:43:D2:EA:3A:57:81:98:0D:33:BA:22:F9:A5:5C:E9:DE:61:8C:1A:9B:51:A7:94:A9:56",
-  "releaseDate": "2026-12-19",
-  "releaseTitle": "Neel Traders ERP v1.0.4",
+  "versionName": "1.0.5",
+  "versionCode": 6,
+  "releaseDate": "2026-12-21",
+  "releaseTitle": "Neel Traders ERP 1.0.5",
   "changeLog": [
-    "Improved Purchase Invoice and Commission Purchase draft handling.",
-    "Prevented duplicate unfinished Purchase drafts.",
-    "Improved purchase workflow validation.",
-    "Updated Android application build."
+    "Added separate Lot-wise, Pallet-wise and Item-wise Stock Register views.",
+    "Added Stock Transfer dispatch, receipt and reconciliation workflow.",
+    "Improved Movement Detector with additional stock and transfer checks.",
+    "Improved Dashboard stock-in-transit information."
   ],
-  "newFeatures": [],
+  "newFeatures": [
+    "Stock Transfer with partial receipt and shortage or excess tracking.",
+    "Separate Stock Journal and Stock Transfer modules."
+  ],
   "improvements": [
-    "Improved Purchase draft management.",
-    "Improved purchase workflow validation."
+    "Improved Lot and Pallet stock details.",
+    "Improved Dashboard stock summaries and navigation.",
+    "Improved master deletion protection."
   ],
   "bugFixes": [
-    "Prevented duplicate unfinished Purchase drafts."
+    "Improved purchase voucher numbering and challan settlement.",
+    "Prevented duplicate stock inward posting during challan settlement.",
+    "Improved vehicle number validation.",
+    "Improved save confirmation messages."
   ],
-  "knownIssues": [],
+  "knownIssues": [
+    "Sales, Accounts and Reports are not yet fully connected.",
+    "Android keyboard and toast positioning still require device verification."
+  ],
   "mandatory": false,
+  "apkUrl": "https://github.com/neeltraders2025data/neel-traders-erp-dev-apk-releases/releases/download/v1.0.5/neel-traders-erp-1.0.5.apk",
+  "fileSizeBytes": 12569509,
+  "sha256": "A4DD67DBFC34BCDE56F38510A1CBF16EF64C7CD7365BDF0657457D00F92D9F3F",
+  "signingCertificateSha256": "32202815D655C243D2EA3A5781980D33BA22F9A55CE9DE618C1A9B51A794A956",
   "releaseNotes": [
-    "Neel Traders ERP version 1.0.4 is available.",
-    "This release improves Purchase Invoice and Commission Purchase draft handling.",
-    "Version Code: 5"
+    "Stock Register now provides separate Lot-wise, Pallet-wise and Item-wise views.",
+    "Stock Transfer supports dispatch, receipt, partial receipt and reconciliation.",
+    "Movement Detector identifies additional stock and transfer discrepancies.",
+    "Dashboard displays stock-in-transit information.",
+    "Purchase voucher numbering and Bill From Challan stock posting have been improved.",
+    "Vehicle number validation and save confirmation messages have been improved."
   ]
 }

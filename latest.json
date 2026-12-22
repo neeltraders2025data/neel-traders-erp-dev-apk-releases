@@ -1,45 +1,39 @@
 {
   "packageId": "in.neeltraders.erp.dev",
-  "versionName": "1.0.5",
-  "versionCode": 6,
-  "releaseDate": "2026-12-21",
-  "releaseTitle": "Neel Traders ERP 1.0.5",
+  "versionName": "1.0.6",
+  "versionCode": 7,
+  "releaseDate": "2026-12-22",
+  "releaseTitle": "Neel Traders ERP v1.0.6",
   "changeLog": [
-    "Added separate Lot-wise, Pallet-wise and Item-wise Stock Register views.",
-    "Added Stock Transfer dispatch, receipt and reconciliation workflow.",
-    "Improved Movement Detector with additional stock and transfer checks.",
-    "Improved Dashboard stock-in-transit information."
+    "Fixed SQLite startup when an existing database connection is retained.",
+    "Improved local database connection reuse.",
+    "Preserved existing company, purchase and stock records.",
+    "Retained all v1.0.5 purchase and stock improvements."
   ],
   "newFeatures": [
-    "Stock Transfer with partial receipt and shortage or excess tracking.",
-    "Separate Stock Journal and Stock Transfer modules."
+    "Improved SQLite connection recovery during application startup."
   ],
   "improvements": [
-    "Improved Lot and Pallet stock details.",
-    "Improved Dashboard stock summaries and navigation.",
-    "Improved master deletion protection."
+    "Reuses an existing SQLite connection instead of creating a duplicate.",
+    "Checks database open status before opening it.",
+    "Preserves existing database schema and additive migrations."
   ],
   "bugFixes": [
-    "Improved purchase voucher numbering and challan settlement.",
-    "Prevented duplicate stock inward posting during challan settlement.",
-    "Improved vehicle number validation.",
-    "Improved save confirmation messages."
+    "Fixed duplicate SQLite connection creation during startup."
   ],
   "knownIssues": [
     "Sales, Accounts and Reports are not yet fully connected.",
     "Android keyboard and toast positioning still require device verification."
   ],
   "mandatory": false,
-  "apkUrl": "https://github.com/neeltraders2025data/neel-traders-erp-dev-apk-releases/releases/download/v1.0.5/neel-traders-erp-1.0.5.apk",
-  "fileSizeBytes": 12569509,
-  "sha256": "A4DD67DBFC34BCDE56F38510A1CBF16EF64C7CD7365BDF0657457D00F92D9F3F",
+  "apkUrl": "https://github.com/neeltraders2025data/neel-traders-erp-dev-apk-releases/releases/download/v1.0.6/neel-traders-erp-1.0.6.apk",
+  "fileSizeBytes": 12569577,
+  "sha256": "12DA246FBBFAF778EACD20A63706D4EFE30E74B793429EBDC41A9A48E086F8C0",
   "signingCertificateSha256": "32202815D655C243D2EA3A5781980D33BA22F9A55CE9DE618C1A9B51A794A956",
   "releaseNotes": [
-    "Stock Register now provides separate Lot-wise, Pallet-wise and Item-wise views.",
-    "Stock Transfer supports dispatch, receipt, partial receipt and reconciliation.",
-    "Movement Detector identifies additional stock and transfer discrepancies.",
-    "Dashboard displays stock-in-transit information.",
-    "Purchase voucher numbering and Bill From Challan stock posting have been improved.",
-    "Vehicle number validation and save confirmation messages have been improved."
+    "Neel Traders ERP version 1.0.6 is available.",
+    "Improved SQLite startup and connection recovery.",
+    "Existing local business data is preserved.",
+    "Version Code: 7"
   ]
 }
